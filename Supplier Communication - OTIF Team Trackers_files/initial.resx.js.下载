@@ -1,0 +1,58 @@
+"use strict";(self.odspNextWebpackJsonp=self.odspNextWebpackJsonp||[]).push([["initial.resx"],{858:e=>{e.exports=JSON.parse('{"a":"已自动标记此文件"}')}
+,857:e=>{e.exports=JSON.parse('{"a":"此文件已标记","c":"已自动标记此文件","b":"已手动标记此文件"}')}
+,872:e=>{e.exports=JSON.parse('{"b":"关键字","a":"清除"}')}
+,440:e=>{e.exports=JSON.parse('{"c":"是","b":"否","g":"平均值 ({0})","k":"你的分级","d":"你尚未打分","e":"1||2-","f":"你已将此评定为 {0} 星。||你已将此评定为 {0} 星。","h":"{0}%","i":"只读","a":"已阻止","j":"{0} 的个人资料图像"}')}
+,756:e=>{e.exports=JSON.parse('{"b":"文件大小","a":"活动"}')}
+,865:e=>{e.exports=JSON.parse('{"a":"添加 {0}","c":"将打开 {0} 的个人资料卡片","b":"添加用户"}')}
+,761:e=>{e.exports=JSON.parse('{"f":"未分配","b":"展开组 {0}","a":"折叠组 {0}","e":"展开或折叠所有组","h":"全部显示","g":"选择组 {0} 中的所有项目","d":"组标题行 {0}","c":"组 {0} 的页脚行"}')}
+,796:e=>{e.exports=JSON.parse('{"e":"与我共享","c":"我的列表","b":"我的文件","a":"收藏此列表","f":"从收藏夹中删除此列表","g":"{0} 的清单","d":"仅在联机时可用"}')}
+,810:e=>{e.exports=JSON.parse('{"d":"列表预览","b":"帮助塑造 Microsoft Lists 的未来。","c":"帮助塑造 Microsoft Lists 的未来。","a":"了解详细信息并提供反馈"}')}
+,431:e=>{e.exports=JSON.parse('{"b":"筛选器","f":"其他视图","a":"添加视图","e":"列表视图","c":"分组依据","h":"选择要分组的字段","d":"按{0}分组","g":"移除“按 {0} 分组”","i":"排序"}')}
+,792:e=>{e.exports=JSON.parse('{"f":"列表","e":"以列表形式查看项和详细信息","b":"紧凑列表","a":"以紧凑列表形式查看项目和详细信息","d":"平铺","c":"通过平铺预览查看项"}')}
+,889:e=>{e.exports=JSON.parse('{"a":"添加新项目","b":"此字段需要一个值"}')}
+,910:e=>{e.exports=JSON.parse('{"c":"预览","b":"在文件资源管理器中查看","a":"配置图像标记器"}')}
+,19:e=>{e.exports=JSON.parse('{"e":"自动化","t":"删除","v":"编辑","j":"批注","B":"导出","y":"导出到 CSV","x":"使用架构导出到 CSV","z":"导出到 Excel","A":"导出到 Power BI","w":"退出网格视图","u":"在网格视图中编辑","a":"添加新项目","R":"新建","Q":"文件夹","I":"项","F":"详细信息","E":"打开详细内容窗格","h":"已选择 {0} 项","b":"提醒我","K":"管理警报","d":"批准/拒绝","k":"合规性详细信息","ib":"撤消","$":"规则","Z":"快速步骤","r":"创建规则","M":"管理规则","q":"创建快速步骤","L":"管理快速步骤","_":"重做","cb":"工作流","G":"集成","ab":"正在加载...","Y":"Power BI","ob":"可视化列表","rb":"可视化库","T":"无可用报告","l":"配置审批","S":"没有可用的流","P":"流","X":"Power Automate","o":"创建流","tb":"查看你的流","m":"配置流","db":"配置页面审批流","nb":"设置提醒","D":"表单","i":"在站点中打开","N":"更多","V":"在 SharePoint 中打开","U":"在 OneDrive 中打开","W":"Power Apps","p":"创建应用","s":"自定义表单","eb":"查看所有应用","C":"完成设置","O":"移动到","J":"列表","g":"自动化中心","f":"配置","sb":"工作流","c":"审批","n":"将字段值复制到剪贴板","H":"项目链接: {0}"}')}
+,909:e=>{e.exports=JSON.parse('{"a":"使用 Copilot 创建","b":"规则如下:","f":"很抱歉，我不确定要根据你的输入执行什么操作。请使用更具体的请求重试或提供其他上下文。","j":"很抱歉，我已达到生成回复的字符限制。请稍后重试或使用更短的提示重试。","g":"很抱歉，处理回复时出错。请使用其他语句重试或重述你的问题。","c":"很抱歉，我无法为该输入生成响应。请使用其他提示重试。","d":"很抱歉，当前似乎存在生成响应的问题。请稍后重试。","e":"正在生成响应...","i":"已放弃规则。是否要新建一个?","h":"已成功保存规则! 是否要新建一个?"}')}
+,790:e=>{e.exports=JSON.parse('{"b":"已打开此列表","a":"列表中存在的人"}')}
+,791:e=>{e.exports=JSON.parse('{"a":"切换视图选项"}')}
+,905:e=>{e.exports=JSON.parse('{"e":"创建新视图","k":"设置当前视图的格式","i":"编辑当前视图","s":"保存视图","q":"将视图另存为","r":"将视图另存为...","t":"将当前视图设为默认","o":"重命名视图","h":"删除视图","l":"列表","d":"精简列表","j":"固定高度","c":"自动调整高度","f":"自定义卡片","u":"周","v":"工作周","m":"月","g":"日期","b":"添加或删除字段","a":"{0}*","p":"重置视图","n":"其他视图"}')}
+,812:e=>{e.exports=JSON.parse('{"a":"已打开此列表"}')}
+,816:e=>{e.exports=JSON.parse('{"a":"出错了","c":"尝试刷新页面","b":"出错了，无法显示页面。"}')}
+,226:e=>{e.exports=JSON.parse('{"b":"仅在联机时可用","a":"{0}。脱机时禁用"}')}
+,818:e=>{e.exports=JSON.parse('{"a":"相关 ID: {0}","b":"Internet 已断开连接"}')}
+,896:e=>{e.exports=JSON.parse('{"a":"将文件和文件夹拖到此处以上传。"}')}
+,868:e=>{e.exports=JSON.parse('{"b":"缺少 {0} 个字段||缺少 {0} 个字段","a":"1||2-","c":"缺少 {0}","e":"必需信息","d":"已解决"}')}
+,738:e=>{e.exports=JSON.parse('{"NONE":"无","SUM":"求和","COUNT":"计数","AVG":"平均值","MAX":"最大值","MIN":"最小值","STDEV":"标准偏差","VAR":"方差"}')}
+,737:e=>{e.exports=JSON.parse('{"b":"是","a":"否"}')}
+,402:e=>{e.exports=JSON.parse('{"a":"需要注意的文件","b":"需要注意的项目","d":"需要注意的页面","c":"缺失的信息"}')}
+,836:e=>{e.exports=JSON.parse('{"a":"向 Microsoft 提供反馈"}')}
+,870:e=>{e.exports=JSON.parse('{"b":"是","a":"否"}')}
+,728:e=>{e.exports=JSON.parse('{"b":"未提交","c":"已请求","d":"已拒绝","a":"已批准"}')}
+,805:e=>{e.exports=JSON.parse('{"t":"深红色","u":"红色","v":"橙色","w":"绿色","x":"深绿色","y":"青色","z":"蓝色","A":"海军蓝","B":"蓝紫","C":"深蓝色","D":"淡紫色","E":"粉红色","o":"火箭","n":"机器人","e":"虫子","a":"飞机","f":"日历","s":"目标","g":"剪贴板","i":"调色板","l":"灯泡","j":"多维数据集","c":"烧杯","p":"储钱罐","r":"播放列表","k":"医院","b":"银行","m":"地图图钉","h":"咖啡杯","q":"购物车","d":"生日蛋糕"}')}
+,428:e=>{e.exports=JSON.parse('{"c":"更多","b":"“更多”按钮","a":"更多操作"}')}
+,854:e=>{e.exports=JSON.parse('{"a":"{0} 文件夹","b":"已共享","c":"快捷方式"}')}
+,776:e=>{e.exports=JSON.parse('{"a":"更多","b":"更多命令"}')}
+,421:e=>{e.exports=JSON.parse('{"a":"新建"}')}
+,238:e=>{e.exports=JSON.parse('{"k":"{0} 个赞||{0} 个赞||{0} 个赞","j":"0||1||2-","c":"你已将此评定为 {0} 星。若要修改，请单击星标。||你已将此评定为 {0} 星。若要修改，请单击星标","g":"1||2-","e":"单击此star可将评级更新为{0} star||单击此star可将评级更新为{0}星","d":"1||2-","a":"平均评分为 {0}","i":"你的分级","f":"{0} 已评级","b":"你已点赞此项目，单击以取消赞","h":"单击以点赞此项目"}')}
+,891:e=>{e.exports=JSON.parse('{"a":"文件夹","b":"文件"}')}
+,882:e=>{e.exports=JSON.parse('{"a":"选择所有行"}')}
+,876:e=>{e.exports=JSON.parse('{"a":"选择行"}')}
+,878:e=>{e.exports=JSON.parse('{"a":"已选择 {0} 个"}')}
+,446:e=>{e.exports=JSON.parse('{"a":"添加列","b":"单击查看详细信息","c":"计算时出错","d":"一个或多个字段有错误。单击以导航到错误字段。"}')}
+,425:e=>{e.exports=JSON.parse('{"RelativeDateTime_AFewSeconds":"几秒钟前","RelativeDateTime_AFewSeconds_StartWithLowerCase":"几秒钟前","RelativeDateTime_AFewSecondsFuture":"几秒钟后","RelativeDateTime_AFewSecondsFuture_StartWithLowerCase":"几秒钟后","RelativeDateTime_AboutAMinuteFuture":"约 1 分钟后","RelativeDateTime_AboutAMinuteFuture_StartWithLowerCase":"约 1 分钟后","RelativeDateTime_LessThanAMinute":"不到 1 分钟前","RelativeDateTime_LessThanAMinute_StartWithLowerCase":"不到 1 分钟前","RelativeDateTime_AboutAMinute":"约 1 分钟前","RelativeDateTime_AboutAMinute_StartWithLowerCase":"约 1 分钟前","RelativeDateTime_XMinutesFuture":"{0} 分钟后||{0} 分钟后","RelativeDateTime_XMinutesFuture_StartWithLowerCase":"{0} 分钟后||{0} 分钟后","RelativeDateTime_XMinutesFutureIntervals":"1||2-","RelativeDateTime_XMinutesIntervals":"1||2-","RelativeDateTime_AboutAnHourFuture":"约 1 小时后","RelativeDateTime_AboutAnHourFuture_StartWithLowerCase":"约 1 小时后","RelativeDateTime_AboutAnHour":"约 1 小时前","RelativeDateTime_AboutAnHour_StartWithLowerCase":"约 1 小时前","RelativeDateTime_Tomorrow":"明天","RelativeDateTime_Tomorrow_StartWithLowerCase":"明天","RelativeDateTime_Yesterday":"昨天","RelativeDateTime_Yesterday_StartWithLowerCase":"昨天","RelativeDateTime_YesterdayAndTime":"昨天 {0}","RelativeDateTime_YesterdayAndTime_StartWithLowerCase":"昨天 {0}","DateTime_DateAndTime":"{0} {1}","RelativeDateTime_TomorrowAndTime":"明天 {0}","RelativeDateTime_TomorrowAndTime_StartWithLowerCase":"明天 {0}","RelativeDateTime_XHoursFuture":"{0} 小时后||{0} 小时后","RelativeDateTime_XHoursFuture_StartWithLowerCase":"{0} 小时后||{0} 小时后","RelativeDateTime_XHours":"{0} 小时前||{0} 小时前","RelativeDateTime_XHoursFutureIntervals":"1||2-","RelativeDateTime_XHoursIntervals":"1||2-","RelativeDateTime_DayAndTime":"{0} {1}","RelativeDateTime_DayAndTime_CommaSeparator":"{0}, {1}","RelativeDateTime_XDaysFuture":"{0} 天后||{0} 天后","RelativeDateTime_XDays":"{0} 天前||{0} 天前","RelativeDateTime_XDaysFutureIntervals":"1||2-","RelativeDateTime_XDaysIntervals":"1||2-","RelativeDateTime_Today":"今天","RelativeDateTime_Today_StartWithLowerCase":"今天","RelativeDateTime_XMinutes":"{0} 分钟前||{0} 分钟前","MonthAndYear":"{1} {0} ","today":"今天","yesterday":"昨天","FriendlyDateTime_JustNow_withinSentence":"刚刚","FriendlyDateTime_JustNow_asSentence":"刚刚","FriendlyDateTime_hoursShort":"{0} 小时前","FriendlyDateTime_minutesShort":"{0} 分钟前"}')}
+,853:e=>{e.exports=JSON.parse('{"p":"黄色","h":"灰色","f":"深红色","n":"浅红色","c":"深橙色","k":"浅橙色","b":"深绿色","j":"浅绿色","g":"深青色","o":"浅青色","a":"深蓝色","i":"浅蓝色","e":"深紫色","m":"淡紫色","d":"深粉色","l":"浅粉色"}')}
+,861:e=>{e.exports=JSON.parse('{"b":"{0}° {1}\\u0027 {2}\\u0022 {3}","c":"{0}{1}","a":"N|S|E|W"}')}
+,736:e=>{e.exports=JSON.parse('{"f":"{0} TB","c":"{0} GB","e":"{0} MB","d":"{0} KB","a":"{0} 字节","b":"1 字节","g":"< 0.1 GB"}')}
+,798:e=>{e.exports=JSON.parse('{"e":"此列表已同步。","b":"已保存到你的设备。重新连接时，您的更改将同步。","i":"正在同步更改...","a":"请登录以重新打开脱机模式。","h":"无法同步你的某些更改。解决冲突以保持同步。","f":"正在将此列表设为脱机可用...","j":"此列表不可脱机使用。了解更多信息","c":"Some changes could not be synced.","d":"此列表正在同步。上次同步时间: {0}。","g":"请{0}登录{1}以同步此列表并使用脱机模式。"}')}
+,846:e=>{e.exports=JSON.parse('{"d":"{0} 注释||{0} 注释","c":"1||2-","b":"{0} 条批注，请向此项添加批注。||{0} 条批注，请向此项添加批注。","a":"1||2-"}')}
+,847:e=>{e.exports=JSON.parse('{"b":"更多操作","a":"添加注释","c":"共享"}')}
+,815:e=>{e.exports=JSON.parse('{"j":"此项目可能不存在或已不再可用","i":"此项目可能已被删除、已过期，或者你可能没有查看它的权限。有关详细信息，请与此项目的所有者联系。","b":"发生错误","a":"请重试或刷新页面。","h":"指定的视图无效","g":"指定的视图可能已被删除，或者你可能没有查看它的权限。有关详细信息，请与网站所有者联系。","f":"指定的列表无效","e":"指定的列表可能已被删除，或者你可能没有查看它的权限。有关详细信息，请与网站所有者联系。","l":"列表中的项目数超过列表视图阈值，上限为 5000 个项目。可以返回该列表以选择其他视图，或访问以下文章获取有关如何解决该问题的指南: {0}。","k":"管理具有多个项目的列表和库","d":"无法连接到 Microsoft 365","c":"请检查 Internet 连接，然后再试。","m":"无法加载此列表，因为 URL 超过 2000 个字符。请尝试删除一些筛选器或缩短 URL 的长度。"}')}
+,782:e=>{e.exports=JSON.parse('{"a":"报告问题"}')}
+,217:e=>{e.exports=JSON.parse('{"c":"共享","a":"复制链接","b":"管理访问权限"}')}
+,784:e=>{e.exports=JSON.parse('{"a":"版本历史记录"}')}
+,817:e=>{e.exports=JSON.parse('{"a":"返回","b":"重试"}')}
+,912:e=>{e.exports=JSON.parse('{"a":"感叹号","i":"网络脱机","f":"很抱歉，出现了问题","e":"无法连接到 OneDrive","h":"连接到 Internet 以打开此页","b":"未知呈现失败。","c":"请检查 Internet 连接，然后再试。","d":"重新连接到 Internet 以打开此页面。","g":"当前无法在脱机状态下打开此页面。请稍后再试。"}')}
+,888:e=>{e.exports=JSON.parse('{"a":"我的文件"}')}
+,833:e=>{e.exports=JSON.parse('{"b":"仅在联机时可用","a":"{0}。脱机时禁用"}')}
+,831:e=>{e.exports=JSON.parse('{"a":"正在加载…","c":"Copilot","b":"打开代理"}')}
+}]),define("initial.resx",[],{});
